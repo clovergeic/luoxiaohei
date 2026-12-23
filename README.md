@@ -2,7 +2,7 @@
 
 <img src="https://s4.anilist.co/file/anilistcdn/media/anime/banner/112023-n0AXMF851QK8.jpg" alt="《罗小黑战记》世界观海报" width="100%">
 
-# 🐈‍⬛ 罗小黑｜The Legend of Hei
+# 罗小黑｜The Legend of Hei
 
 > **「有你的地方，就是家。」**
 >
